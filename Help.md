@@ -2,7 +2,7 @@
 
 If you have suggestions to fix or improve the plugin, feel free to [submit an issue here](https://github.com/eq2reapp/ActCurseTracker/issues/new).
 
-## Setup
+## Configure healers
 
 In ACT, open the `Plugins` tab, and then the `Curse Tracker` tab. Here you'll find some options to manage the popup window, as well an area to setup and manage healers you want to track.
 
@@ -25,3 +25,13 @@ If you right-click on a healer you will have the option to quickly remove or dea
 When you deactivate a healer, they remain configured in your list but they will not show a cooldown timer in the pop-up window.
 
 If you enable the `Activate healers from /whoraid` option, then any healers you have configured will be automatically activated or deactivated when you type `whoraid` in-game. This can be handy for updating the list whenever the raid composition is changed up.
+
+## Pop-up window
+
+You can open the pop-up window by clicking `Show Tracker Window` on the plugin options tab, or by clicking the `Show Curses` button in the top-right corner of the ACT window.
+
+If you click on a healer in the pop-up window, the main ACT window will open to the plugin options tab, and automatically select the healer in the grid. You can use this feature to quickly edit that healer. You can also click the `Options` button to return to the plugin options tab.
+
+Clicking the `Cures` button will show a tiny list of recent curse cures, including the healer and the victim. You can resize the window to see the details more easily.
+
+Clicking the `Clear` button will reset any timers currently counting-down, and clear the list of cures.
