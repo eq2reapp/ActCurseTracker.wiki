@@ -16,7 +16,7 @@ By default, new healers will be added to the list whenever ACT detects a curse c
 - Making a healer `Active` (the default for new healers) will show them in the pop-up window. If you have a rotating cast of healers in your raid (or raid with multiple teams), this will help keep the pop-up window tidy. There are a some additional ways to manage the set of active healers, which will be explained below.
 - The `Pin to top` option allows that healer to always appear at the top of the pop-up window list
 
-Once you add a healer, they will be added to the grid underneath. At any time, you can select a healer in the grid, and edit their options (or remove them).
+Once you add a healer, they will be added to the grid underneath. At any time, you can select a healer in the grid, and edit their options (or remove them). Clicking on a column header will sort the grid.
 
 If you right-click on a healer you will have the option to quickly remove or deactivate that healer, or you can activate or deactivate multiple healers simultaneously:
 
